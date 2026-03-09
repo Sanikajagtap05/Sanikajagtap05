@@ -1,5 +1,56 @@
-# 💫 About Me:
-const sanika = {<br>    role: "Full Stack MERN Developer",<br><br>    code: ["JavaScript", "HTML5", "CSS3"],<br><br>    askMeAbout: [<br>        "full stack web development",<br>        "MERN stack applications",<br>        "REST API development",<br>        "responsive UI design",<br>        "modern JavaScript frameworks"<br>    ],<br><br>    technologies: {<br><br>        frontend: [<br>            "HTML5",<br>            "CSS3",<br>            "JavaScript",<br>            "Bootstrap",<br>            "React.js",<br>            "Redux",<br>            "Tailwind CSS",<br>            "Next.js"<br>        ],<br><br>        backend: [<br>            "Node.js",<br>            "Express.js",<br>            "MongoDB",<br>            "REST APIs",<br>            "Authentication & Authorization"<br>        ],<br><br>        devOps: [<br>            "Git",<br>            "GitHub",<br>            "Docker (Basics)",<br>            "AWS (Basics)",<br>            "CI/CD (Basics)"<br>        ]<br>    },<br><br>    currentFocus: "Building scalable MERN stack applications and modern web interfaces",<br><br>    education: "Computer Science Graduate"<br>};
+
+    {
+      "sanika": {
+        "role": "Full Stack MERN Developer",
+    
+        "code": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ],
+    
+        "askMeAbout": [
+          "full stack web development",
+          "MERN stack applications",
+          "REST API development",
+          "responsive UI design",
+          "modern JavaScript frameworks"
+        ],
+    
+        "technologies": {
+          "frontend": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Bootstrap",
+            "React.js",
+            "Redux",
+            "Tailwind CSS",
+            "Next.js"
+          ],
+    
+          "backend": [
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "REST APIs",
+            "Authentication & Authorization"
+          ],
+    
+          "devOps": [
+            "Git",
+            "GitHub",
+            "Docker (Basics)",
+            "AWS (Basics)",
+            "CI/CD (Basics)"
+          ]
+        },
+    
+        "currentFocus": "Building scalable MERN stack applications and modern web interfaces",
+    
+        "education": "Computer Science Graduate"
+      }
+    }
 
 
 ## 🌐 Socials:
